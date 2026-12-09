@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /Regular 4 0 R /Bold 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2564 >>
+stream
+0.10 0.32 0.26 rg 48 738 499 3 re f
+0.12 0.17 0.16 rg BT /Bold 34 Tf 48 776 Td (Vincent Aol) Tj ET
+0.12 0.17 0.16 rg BT /Regular 14 Tf 48 752 Td (Full-Stack Software Developer | Kenya) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 716 Td (aolvincent83@gmail.com  |  github.com/aolobiero) Tj ET
+0.10 0.32 0.26 rg BT /Bold 11 Tf 48 674 Td (PROFILE) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 653 Td (Full-stack developer focused on secure backend systems, responsive interfaces,) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 637 Td (and practical web applications for healthcare, education, and business.) Tj ET
+0.10 0.32 0.26 rg BT /Bold 11 Tf 48 593 Td (TECHNICAL SKILLS) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 572 Td (Backend: Java, Spring Boot, Python, PHP, REST APIs, authentication) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 556 Td (Frontend and design: React, JavaScript, HTML, CSS, Figma) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 540 Td (Data and delivery: PostgreSQL, MySQL, Supabase, Docker, Linux, Netlify) Tj ET
+0.10 0.32 0.26 rg BT /Bold 11 Tf 48 496 Td (SELECTED PROJECTS) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 475 Td (Mother & Child Health eBook | In development) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 459 Td (Maternal and child health workflows, including clinical dashboards and ANC records.) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 443 Td (React, Spring Boot, PostgreSQL) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 414 Td (CampusMarket | Student marketplace) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 398 Td (A marketplace with listings, user accounts, and a containerized PHP environment.) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 382 Td (PHP, MySQL, Docker) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 353 Td (Deba Ventures | Business website) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 337 Td (A business site with client request management and newsletter integrations.) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 321 Td (JavaScript, Supabase, Netlify) Tj ET
+0.10 0.32 0.26 rg BT /Bold 11 Tf 48 277 Td (EDUCATION & CERTIFICATION) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 256 Td (BSc Computer Science | Undergraduate studies) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 240 Td (Multimedia University of Kenya) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 211 Td (Diploma in Software Engineering) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 195 Td (Zetech University) Tj ET
+0.12 0.17 0.16 rg BT /Bold 11 Tf 48 166 Td (CCNA) Tj ET
+0.12 0.17 0.16 rg BT /Regular 11 Tf 48 150 Td (Networking certification) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Vincent Aol - CV) /Author (Vincent Aol) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000069 00000 n 
+0000000126 00000 n 
+0000000269 00000 n 
+0000000339 00000 n 
+0000000414 00000 n 
+0000003029 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+3098
+%%EOF
